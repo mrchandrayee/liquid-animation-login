@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050817">
+  <title>Liquid Animation Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><h1>Liquid Animation Login</h1></header>
+
+  <main class="scene">
+    <div class="liquid liquid-blue" aria-hidden="true"></div>
+    <div class="liquid liquid-cyan" aria-hidden="true"></div>
+    <div class="liquid liquid-green" aria-hidden="true"></div>
+    <div class="liquid liquid-purple" aria-hidden="true"></div>
+
+    <section class="glass-card" id="card" aria-label="Login panel">
+      <div class="login-view" id="loginView">
+        <div class="brand-mark" aria-hidden="true">L</div>
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Login to continue your journey</p>
+
+        <form id="loginForm" novalidate>
+          <label class="sr-only" for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="Email Address" autocomplete="email" required>
+
+          <label class="sr-only" for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required minlength="4">
+
+          <div class="form-options">
+            <label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label>
+            <a href="#" id="forgotLink">Forgot Password?</a>
+          </div>
+
+          <p class="form-message" id="formMessage" role="alert" aria-live="polite"></p>
+          <button class="login-button" id="loginButton" type="submit"><span>LOGIN</span></button>
+        </form>
+
+        <p class="signup-line">Don't have an account? <a href="#" id="createLink">Create Account</a></p>
+      </div>
+
+      <div class="loading-view" id="loadingView" aria-live="polite">
+        <span class="spinner"></span>
+        <p>Signing you in...</p>
+      </div>
+
+      <div class="success-view" id="successView" aria-live="polite">
+        <div class="success-icon"><svg viewBox="0 0 64 64" role="img" aria-label="Success"><path d="M13 33 L26 46 L52 18"/></svg></div>
+        <h2>Login Successful!</h2>
+        <p>Welcome back! You have successfully logged in.</p>
+        <button class="login-button again-button" id="againButton" type="button"><span>CONTINUE</span></button>
+      </div>
+    </section>
+    <div class="video-caption">Comment "Login" for code</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
